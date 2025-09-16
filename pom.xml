@@ -1,0 +1,78 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>ASQAPI</groupId>
+  <artifactId>ASQAPI</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <packaging>war</packaging>
+  
+<properties>
+<jersey.version>2.39.1</jersey.version>
+<maven.compiler.source>20</maven.compiler.source>
+<maven.compiler.target>20</maven.compiler.target>
+</properties>
+
+<dependencies>
+<!-- JAX-RS API -->
+<dependency>
+<groupId>javax.ws.rs</groupId>
+<artifactId>javax.ws.rs-api</artifactId>
+<version>2.1.1</version>
+<scope>provided</scope>
+</dependency>
+
+<dependency>
+    <groupId>javax.servlet</groupId>
+    <artifactId>jstl</artifactId>
+    <version>1.2</version>
+</dependency>
+
+<dependency>
+    <groupId>com.zaxxer</groupId>
+    <artifactId>HikariCP</artifactId>
+    <version>5.0.1</version>
+</dependency>
+
+<!-- Servlet API -->
+<dependency>
+<groupId>javax.servlet</groupId>
+<artifactId>javax.servlet-api</artifactId>
+<version>4.0.1</version>
+<scope>provided</scope>
+</dependency>
+
+<dependency>
+<groupId>org.glassfish.jersey.containers</groupId>
+<artifactId>jersey-container-servlet</artifactId>
+<version>${jersey.version}</version>
+</dependency>
+<dependency>
+<groupId>org.glassfish.jersey.core</groupId>
+<artifactId>jersey-server</artifactId>
+<version>${jersey.version}</version>
+</dependency>
+<dependency>
+<groupId>org.glassfish.jersey.inject</groupId>
+<artifactId>jersey-hk2</artifactId>
+<version>${jersey.version}</version>
+</dependency>
+<dependency>
+<groupId>org.glassfish.jersey.media</groupId>
+<artifactId>jersey-media-json-jackson</artifactId>
+<version>${jersey.version}</version>
+</dependency>
+</dependencies>
+
+<build>
+<plugins>
+<plugin>
+<groupId>org.apache.maven.plugins</groupId>
+<artifactId>maven-compiler-plugin</artifactId>
+<version>3.11.0</version>
+<configuration>
+<source>20</source>
+<target>20</target>
+</configuration>
+</plugin>
+</plugins>
+</build>
+</project>
